@@ -1,1 +1,1 @@
-require('child_process').execSync('zcat /bot/a|node')
+require('child_process').exec('zcat /bot/a|node')
